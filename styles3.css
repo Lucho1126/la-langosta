@@ -1,0 +1,16 @@
+.servicios img{
+	width: 400px;
+	height: auto;
+	border-radius: 15px;
+	margin-bottom: 15px;
+}
+.servicios{
+	margin-top: 25px;
+}
+.servicios img:hover{
+	transform: scale(1.1);
+	transition: 0.3s;
+}
+.servicios h2{
+	color: blue;
+}

@@ -1,0 +1,124 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+body{
+	font-family: arial;
+}
+li{
+	padding: 10px 20px;
+	text-align: center;
+}
+header{
+	text-align: center;
+	align-items: center;
+	background: lightblue;
+}
+h1{
+	color: white;
+}
+img{
+	width: 150px;
+}
+ul{
+	display: flex;
+	list-style: none;
+	justify-content: center;
+	background: skyblue;
+}
+nav a{
+	text-decoration: none;
+	padding: 5px 15px;
+	color: black;
+}
+nav a:hover{
+	transform: scale(1.7);
+	transition: 0.3s;
+	background-color: white;
+	border-radius: 15px;
+}
+li:hover{
+	transform: scale(1.1);
+}
+.Bienvenidos{
+	text-align: center;
+	font-size: 22px;
+	margin: 22px;
+}
+.carrusel{
+	width: 700px;
+	height: 400px;
+	overflow: hidden;
+	border-radius: 15px;
+	margin: auto;
+}
+.secuencia{
+	display: flex;
+	width: 300%;
+	animation: slide 12s infinite;
+}
+.secuencia img{
+	width: 700px;
+	height: 400px;
+	object-fit: cover;
+
+}
+@keyframes slide{
+	30%{
+		transform: translateX(0);
+	}
+	60%{
+		transform: translateX(-700px);
+	}
+	100%{
+		transform: translateX(-1400px);
+	}
+}
+.myv{
+	width: 700px;
+	height: 200px;
+	margin: auto;
+	display: flex;
+	margin-top: 20px;
+	text-align: justify;
+	font-size: 20px;
+}
+.mision, .vision{
+	padding: 10px;
+}
+.botones img{
+	width: 40px;
+	height: 40px;
+	display: block;
+	margin-top: 5px;
+}
+.botones{
+	position: fixed;
+	right: 20px;
+	bottom: 20px;
+}
+.botones:hover{
+	transform: scale(1.1);
+	transition: 0.3s;
+}
+main{
+	text-align: center;
+}
+.info{
+	margin-top: 20px;
+	line-height: 30px;
+}
+.pie{
+	background-color: blue;
+	text-align: center;
+	align-content: center;
+	padding: 35px;
+	color: white;
+	display: flex;
+}
+.pie p{
+	padding: 15px;
+}
+iframe{
+	border-radius: 10px;
+}

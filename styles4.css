@@ -1,0 +1,19 @@
+div{
+	margin-top: 20px;
+}
+main h2{
+	margin-top: 10px;
+}
+h3{
+	color: blue;
+}
+.reservaciones img{
+	width: 400px;
+	height: auto;
+	border-radius: 10px;
+	margin-bottom: 15px;
+}
+.reservaciones img:hover{
+	transform: scale(1.1);
+	transition: 0.3s;
+}
